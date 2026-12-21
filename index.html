@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Seungsu Baek | Korea University</title>
+  <meta name="description" content="Seungsu Baek, Ph.D. student at Korea University’s Computer Systems Laboratory. Research interests include tiered memory and virtual machines.">
+  <meta name="author" content="Seungsu Baek">
+  <link rel="canonical" href="https://seungsubaek.github.io/">
+  <link rel="icon" type="image/svg+xml" href="layers.svg">
+  <meta property="og:title" content="Seungsu Baek | Korea University">
+  <meta property="og:description" content="Computer Systems Laboratory · Tiered memory and virtual machines">
+  <meta property="og:type" content="profile">
+  <meta property="og:url" content="https://seungsubaek.github.io/">
+  <script>
+    try {
+      if (localStorage.getItem('color-theme') === 'dark') {
+        document.documentElement.dataset.theme = 'dark';
+      }
+    } catch {}
+  </script>
+  <link rel="stylesheet" href="homepage.css">
+</head>
+<body id="about">
+  <a class="skip" href="#main">Skip to content</a>
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="external" viewBox="0 0 24 24">
+      <path d="M5 19 19 5M6 5h13v13"/>
+    </symbol>
+    <symbol id="pin" viewBox="0 0 24 24">
+      <path d="M20 10c0 5.5-8 12-8 12S4 15.5 4 10a8 8 0 1 1 16 0Z"/>
+      <circle cx="12" cy="10" r="2.7"/>
+    </symbol>
+  </svg>
+
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="#about" aria-label="Seungsu Baek, home">
+        <img src="layers.svg" width="32" height="32" alt="">
+        <span>Seungsu Baek</span>
+      </a>
+      <nav aria-label="Main">
+        <a href="#about">About</a>
+        <a href="#publications">Publications</a>
+        <a href="#education">Education</a>
+      </nav>
+      <div class="theme" hidden>
+        <button type="button" aria-label="Dark mode" aria-pressed="false">
+          <svg class="icon moon" aria-hidden="true" viewBox="0 0 24 24">
+            <path d="M20.8 14A9.1 9.1 0 0 1 10 3.2 9 9 0 1 0 20.8 14Z"/>
+          </svg>
+          <svg class="icon sun" aria-hidden="true" viewBox="0 0 24 24">
+            <circle cx="12" cy="12" r="4.3"/>
+            <path d="M12 1.5v2m0 17v2M1.5 12h2m17 0h2M4.6 4.6 6 6m12 12 1.4 1.4m0-14.8L18 6M6 18l-1.4 1.4"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap" id="main">
+    <section class="intro" aria-labelledby="name">
+      <div class="bio">
+        <h1 id="name">Seungsu Baek</h1>
+        <p>I’m a Ph.D. student in the <a href="https://csl.korea.ac.kr/">Computer Systems Laboratory</a> at <span>Korea University</span>, advised by <a href="https://jeongseob.github.io/">Prof. Jeongseob Ahn</a>.</p>
+        <p>My research focuses on <strong>tiered memory</strong> and <strong>virtual machines</strong>.</p>
+        <div class="contact">
+          <a href="mailto:ssbaek@csl.korea.ac.kr">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+              <rect x="2" y="4.5" width="20" height="15" rx="2.5"/>
+              <path d="m3 6 8 6a1.8 1.8 0 0 0 2 0l8-6"/>
+            </svg>
+            ssbaek@csl.korea.ac.kr
+          </a>
+          <a href="https://github.com/SeungsuBaek">
+            <svg class="github" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 .4a11.9 11.9 0 0 0-3.76 23.2c.6.11.81-.26.81-.57l-.02-2.21c-3.32.72-4.02-1.41-4.02-1.41-.54-1.38-1.33-1.74-1.33-1.74-1.09-.74.08-.73.08-.73 1.2.09 1.84 1.24 1.84 1.24 1.07 1.83 2.8 1.3 3.49 1 .11-.78.42-1.31.76-1.61-2.65-.3-5.44-1.32-5.44-5.9 0-1.3.46-2.37 1.23-3.2-.12-.3-.53-1.51.12-3.16 0 0 1-.32 3.28 1.22a11.5 11.5 0 0 1 5.98 0C17.3 4.99 18.3 5.31 18.3 5.31c.65 1.65.24 2.86.12 3.16.77.83 1.23 1.9 1.23 3.2 0 4.59-2.8 5.6-5.46 5.9.43.37.81 1.1.81 2.22l-.02 3.24c0 .32.22.69.82.57A11.9 11.9 0 0 0 12 .4Z"/>
+            </svg>
+            GitHub
+            <svg class="icon arrow" aria-hidden="true"><use href="#external"/></svg>
+          </a>
+        </div>
+      </div>
+      <img class="illustration" src="memory.svg" width="460" height="350" alt="">
+    </section>
+
+    <section id="publications" aria-labelledby="pubs-title">
+      <h2 id="pubs-title">Publications</h2>
+      <article class="entry paper">
+        <div class="venue">EuroSys 2023</div>
+        <div>
+          <h3><a href="https://dl.acm.org/doi/10.1145/3552326.3567508">Fast and Efficient Model Serving Using <span>Multi-GPUs</span> with <span>Direct-Host-Access</span></a></h3>
+          <p class="authors"><span>Jinwoo Jeong</span>, <strong>Seungsu Baek</strong>, and <span>Jeongseob Ahn</span></p>
+          <a class="award" href="https://2023.eurosys.org/best-paper.html">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M6.5 3h11v6c0 4-2.65 6.5-5.5 6.5S6.5 13 6.5 9V3ZM6 5H2.5c0 5 1.7 7 4.5 7m11-7h3.5c0 5-1.7 7-4.5 7m-5 3.5V18m-4 3h8m-6.5 0c0-1.4.7-2.4 2.5-3 1.8.6 2.5 1.6 2.5 3"/>
+            </svg>
+            Gilles Muller Best Artifact Award
+          </a>
+          <div class="resources">
+            <a href="https://dl.acm.org/doi/10.1145/3552326.3567508">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M14 2.5H6.5a2 2 0 0 0-2 2v15a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2V8Zm0 0V8h5.5M8.5 12H15m-6.5 4H14"/>
+              </svg>
+              ACM Digital Library
+            </a>
+            <a href="https://github.com/Sys-KU/DeepPlan">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="m6 7-5 5 5 5m12-10 5 5-5 5M14.5 4l-5 16"/>
+              </svg>
+              Code
+            </a>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <section id="education" aria-labelledby="edu-title">
+      <h2 id="edu-title">Education</h2>
+      <ol class="education-list">
+        <li class="entry school">
+          <span class="dates"><time datetime="2022">2022</time> – Present</span>
+          <div>
+            <h3>Korea University</h3>
+            <p>Integrated M.S./Ph.D. Program</p>
+          </div>
+          <span class="location">
+            <svg class="icon" aria-hidden="true"><use href="#pin"/></svg>Seoul, South Korea
+          </span>
+        </li>
+        <li class="entry school">
+          <span class="dates"><time datetime="2016">2016</time> – <time datetime="2022">2022</time></span>
+          <div>
+            <h3>Ajou University</h3>
+            <p>Undergraduate Studies</p>
+          </div>
+          <span class="location">
+            <svg class="icon" aria-hidden="true"><use href="#pin"/></svg>Suwon, South Korea
+          </span>
+        </li>
+      </ol>
+    </section>
+  </main>
+
+  <footer class="wrap">
+    <span>© Seungsu Baek</span>
+    <a href="#about">Back to top <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V4m-7 7 7-7 7 7"/></svg></a>
+  </footer>
+
+  <script>
+    const root = document.documentElement;
+    const toggle = document.querySelector('.theme button');
+    toggle.parentElement.hidden = false;
+    toggle.setAttribute('aria-pressed', root.dataset.theme === 'dark');
+    toggle.addEventListener('click', () => {
+      const theme = root.dataset.theme === 'dark' ? 'light' : 'dark';
+      root.dataset.theme = theme;
+      toggle.setAttribute('aria-pressed', theme === 'dark');
+      try { localStorage.setItem('color-theme', theme); } catch {}
+    });
+  </script>
+</body>
+</html>
